@@ -28,6 +28,7 @@ four-person speaking portions.
 - [IEEE paper — readable Markdown](docs/phase4-report/Phase-4-Plant-Disease-Classification.md)
 - [IEEE paper — PDF](docs/phase4-report/Phase-4-Plant-Disease-Classification.pdf)
 - [Full evaluation results](docs/evaluation/final-results.md)
+- [Separate augmentation follow-up](docs/augmentation-followup/README.md) — measured tradeoffs and an optional paper addendum.
 
 The original experiment is complete. Accuracy was high on PlantVillage and much
 lower on PlantDoc. The paper describes code version `9619975`; optional later

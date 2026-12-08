@@ -155,6 +155,8 @@ class AugmentationComparisonTests(unittest.TestCase):
                          {"comparison.json", "comparison.csv", "comparison.png", "error-patterns.csv", "report.md"})
         content = (destination / "report.md").read_text(encoding="utf-8")
         self.assertIn("previously examined", content)
+        self.assertIn("Changes in common PlantVillage mistakes", content)
+        self.assertIn("Changes in common PlantDoc mistakes", content)
         self.assertIn("not confidence intervals or significance", content)
         self.assertNotIn(str(self.root), (destination / "comparison.json").read_text())
         self.assertGreater((destination / "comparison.png").stat().st_size, 1000)

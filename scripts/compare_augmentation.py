@@ -223,6 +223,7 @@ def write_report(result, destination):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
+    from matplotlib.ticker import PercentFormatter
     fig, axes = plt.subplots(2, 2, figsize=(10, 7), constrained_layout=True)
     for column, split in enumerate(SPLITS):
         for row, metric in enumerate(METRICS):
@@ -240,6 +241,8 @@ def write_report(result, destination):
                    ylim=(0, 1.04), xticks=[0, 1], xticklabels=[NAMES[m] for m in MODES])
             ax.grid(axis="y", alpha=.2)
             ax.set_axisbelow(True)
+            if metric == "accuracy":
+                ax.yaxis.set_major_formatter(PercentFormatter(xmax=1))
             ax.legend(fontsize=8)
     fig.suptitle("Same test images and training budget\nDots: three seeds; error bars: sample standard deviation")
     fig.savefig(destination / "comparison.png", dpi=160)
@@ -258,7 +261,8 @@ def write_report(result, destination):
             sign = "+" if kind == "delta" else ""
             cells.append(f"{scale * stat['mean']:{sign}.{precision}f} ± {scale * stat['sample_standard_deviation']:.{precision}f}" +
                          (suffix if kind == "delta" else ("%" if scale == 100 else "")))
-        lines.append(f"| {NAMES[record['split']]} | {NAMES[record['mode']]} | {record['metric']} | " + " | ".join(cells) + " |")
+        measure = "Accuracy" if record["metric"] == "accuracy" else "Macro F1"
+        lines.append(f"| {NAMES[record['split']]} | {NAMES[record['mode']]} | {measure} | " + " | ".join(cells) + " |")
     lines += ["", "Positive changes mean higher scores; negative changes mean lower scores. "
               "Accuracy changes are percentage points (pp), not percent improvement. "
               "Macro F1 gives each category equal weight.", "", "![Original and augmented results](comparison.png)", "",
@@ -267,17 +271,22 @@ def write_report(result, destination):
     for r in result["rows"]:
         lines.append(f"| {r['seed']} | {NAMES[r['split']]} | {NAMES[r['mode']]} | {r['baseline_accuracy']:.2%} | "
                      f"{r['augmented_accuracy']:.2%} | {r['baseline_macro_f1']:.4f} | {r['augmented_macro_f1']:.4f} |")
-    lines += ["", "## Changes in common PlantDoc mistakes", "",
-              "These are the five most frequent original wrong-category patterns per model. Counts are means across "
-              "three seeds on the same photos, not additional independent images. The CSV includes every observed error pair.", "",
-              "| Model | Actual category | Predicted category | Original errors | Augmented errors | Change |",
-              "| --- | --- | --- | ---: | ---: | ---: |"]
-    for mode in MODES:
-        patterns = sorted((r for r in result["error_patterns"] if r["mode"] == mode and r["split"] == "target_test"),
-                          key=lambda r: (-r["baseline_mean"], r["true_category"], r["predicted_category"]))[:5]
-        for r in patterns:
-            lines.append(f"| {NAMES[mode]} | {r['true_category']} | {r['predicted_category']} | {r['baseline_mean']:.2f} | "
-                         f"{r['augmented_mean']:.2f} | {r['delta_mean']:+.2f} |")
+    # Choose examples by the ORIGINAL errors, so the displayed selection cannot
+    # quietly favor whichever mistakes the new models happen to fix.
+    for split, count in (("source_test", 3), ("target_test", 5)):
+        lines += ["", f"## Changes in common {NAMES[split]} mistakes", "",
+                  f"These are the {count} most frequent original wrong-category patterns per model. Counts are means across "
+                  "three seeds on the same photos, not additional independent images. The CSV includes every observed error pair.", "",
+                  "| Model | Actual category | Predicted category | Original errors | Augmented errors | Change |",
+                  "| --- | --- | --- | ---: | ---: | ---: |"]
+        for mode in MODES:
+            patterns = sorted((r for r in result["error_patterns"] if r["mode"] == mode and r["split"] == split),
+                              key=lambda r: (-r["baseline_mean"], r["true_category"], r["predicted_category"]))[:count]
+            for r in patterns:
+                actual = r["true_category"].replace("___", " — ").replace("_", " ")
+                predicted = r["predicted_category"].replace("___", " — ").replace("_", " ")
+                lines.append(f"| {NAMES[mode]} | {actual} | {predicted} | {r['baseline_mean']:.2f} | "
+                             f"{r['augmented_mean']:.2f} | {r['delta_mean']:+.2f} |")
     lines += ["", "## What this does and does not show", ""]
     lines += [f"- {limit}" for limit in result["limits"]]
     lines += ["", "The original paper and results remain unchanged. This follow-up evaluates one fixed recipe; "

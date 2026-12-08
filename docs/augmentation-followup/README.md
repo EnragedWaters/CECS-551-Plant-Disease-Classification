@@ -16,8 +16,8 @@ gap remained. No new settings were tried after seeing these test scores.
 This follow-up asks whether the existing `basic-v1` augmentation recipe helps
 the frozen and fine-tuned models under the original training budget. It uses the
 same 22 categories, images, seeds and validation-based checkpoint selection.
-PlantDoc is used only for testing. This folder is separate from the submitted
-paper, presentation, demo and official submission package.
+PlantDoc is used only for testing. The original paper, presentation and demo remain unchanged. The submission
+package now includes a separate copy of the addendum PDF.
 
 - [Fixed plan](PLAN.md): the question, exact recipe, limits and run order.
 - [Qualification checks](QUALIFICATION.md): why the saved baseline is comparable.
@@ -90,4 +90,5 @@ This is a useful supplementary finding because it directly tests the augmentatio
 suggestion and reports the tradeoffs. It does not justify replacing the original
 models or claiming the dataset problem is solved. Keep the submitted paper intact;
 if you choose to resubmit, add this separate supplement rather than rewrite the
-original experiment as though it used augmentation. The demo and official submission folder still use the original experiment.
+original experiment as though it used augmentation. The demo still uses the original models. The submission folder includes the
+original paper plus the separate addendum.

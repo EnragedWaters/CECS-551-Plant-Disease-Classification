@@ -127,5 +127,5 @@ The [qualification checks](QUALIFICATION.md) explain baseline compatibility and
 the feasibility trial. The [complete comparison](results/report.md) includes every seed, paired changes,
 figures and error tables. The [selection record](selected-checkpoints.json) was
 committed before test evaluation, and [evaluation evidence](augmented-evaluation.json)
-records all twelve new model/dataset results. The original paper, models, demo and
-official submission package remain separate.
+records all twelve new model/dataset results. The original paper, models and demo remain unchanged; the submission package
+includes this as a separate addendum.

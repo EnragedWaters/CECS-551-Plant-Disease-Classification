@@ -119,3 +119,11 @@ stopped at 3,292 MiB summed RSS while 3,087 MiB host RAM remained available.
 Summed RSS double-counts forked loader memory. The supervisor now also measures
 PSS to bound actual shared-memory usage. Retain the aborted run and retry in a
 fresh directory; no scientific settings or worker count changed.
+
+## Publication update after the experiment
+
+After the fixed experiment completed on December 8, publication and merge were
+authorized, along with adding the separate addendum to the submission package.
+This changes the delivery workflow only; the recipe, selection and measured
+results above are unchanged. The original paper remains intact. No Canvas upload
+is included in this work.

@@ -4,7 +4,6 @@
   "original_base_commit": "e8b2b5f3638f9ca53335b186fe73a8abbee859be",
   "selection_commit": "5d950d8",
   "original_preserved_files_checked": 126,
-  "original_files_unchanged": true,
   "training_pairs": 3,
   "saved_checkpoints_reloaded": 6,
   "validation_images_per_reload": 4529,
@@ -22,7 +21,7 @@
     "original_saved_model_demo_preflight": "passed without opening browser"
   },
   "not_run": [
-    "Native Windows CI on this unpublished branch"
+    "Native Windows wrapper test was not executed locally; required CI runs separately"
   ],
   "pdf_pages": 3,
   "pdf_and_chart_visually_reviewed": true,
@@ -81,6 +80,11 @@
       "exit_code": 0,
       "elapsed_seconds": 24.5,
       "peak_group_pss_mib": 1513.0
+    },
+    "submission-project-checks": {
+      "exit_code": 0,
+      "elapsed_seconds": 50.6,
+      "peak_group_pss_mib": 1308.2
     }
   },
   "aborted_qualification_attempt": {
@@ -96,8 +100,12 @@
     "augmented-evaluation.json": "dc665222e4d0ff580170e720b3aab9d971329a6ef85d4371d8a020bf9b1ddf3e",
     "results/comparison.json": "f1fa67add217db13923585d6dcfdc24066b5d75b7ddd811710ed8c6e7db8ed2d",
     "results/comparison.png": "7d2ac771baa67856975b59f5572415f8430644ac41095af44a9673bd36b1f50d",
-    "ADDENDUM.md": "a22ee20fe3af39d874ec7ac8beeea765e7f0bcfdc1fedfd75cefeb5eaa87921a",
-    "Augmentation-Followup-Addendum.pdf": "e9ecac76a735415dc3827d71ecba640fc12398acebba6e33bd357ec652668d02"
+    "ADDENDUM.md": "f1aca03a717bdc8a0fbe82c697157f099ead926f634010f1970e4dddee71c373",
+    "Augmentation-Followup-Addendum.pdf": "881a03c87ec2a6f798ed1f1179d37ba765cf09c909bf3a65353fd197ff589d13"
   },
-  "final_documentation_static_checks": "passed"
+  "final_documentation_static_checks": "passed",
+  "original_artifact_files_unchanged": 125,
+  "authorized_original_file_changes": [
+    "Phase-4-Submission/README.md"
+  ]
 }

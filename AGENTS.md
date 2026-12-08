@@ -106,7 +106,8 @@ The December 8 augmentation-only follow-up has now been measured separately:
 improve fine-tuned performance. Both models had lower mean PlantVillage accuracy.
 See `docs/augmentation-followup/` for all seeds, checks and the optional addendum;
 local runs are under `outputs/experiments/augmentation-2026-12-08/`. This does not
-change the original paper, official submission or demo models. Do not replace
+change the original paper or demo models. The submission package includes a
+separate copy of the addendum PDF, checked against its source in docs/. Do not replace
 their checkpoints with the new weights or start another recipe without a new
 experiment request. PlantDoc training was not part of this follow-up.
 

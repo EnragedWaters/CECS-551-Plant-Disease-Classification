@@ -1,8 +1,9 @@
 # Follow-up verification — December 8, 2026
 
-The experiment is complete. It remains on `experiment/augmentation-followup`
-for review; it has not been merged or published, and the official submission
-package has not been changed.
+The experiment is complete. The checks below were performed on
+`experiment/augmentation-followup`. The submission package includes a separate
+copy of the addendum; the original paper, results and demo remain unchanged.
+Publication and merging follow the repository’s required Windows and Linux checks.
 
 ## Scientific checks
 
@@ -48,15 +49,19 @@ full research-model UI evaluation. The comparison chart and all three pages of
 the addendum PDF were visually inspected. Tables and the PDF preserve the same
 reported values as the Markdown evidence.
 
-Native Windows CI was **not run for this unpublished branch**. The Windows-only
-skip is an unavailable platform check, not a pass. No check was weakened or
-bypassed. Final documentation-only changes also passed the static checker.
+The native Windows wrapper was not executed in the local Linux run; that skip
+is not a Windows pass. Required Windows and Linux CI results are recorded in
+[GitHub Actions](https://github.com/EnragedWaters/CECS-551-Plant-Disease-Classification/actions).
+Both jobs must pass before merge. No check was weakened or bypassed. The new
+submission addendum uses the same existing copy-consistency guard as the paper.
+Final documentation-only changes also passed the static checker.
 
 ## Preservation and resources
 
-All **126 fingerprinted original files** are unchanged, covering published
-results, the paper, presentation, submission copies, demo assets, original saved
-runs, split lists and original prediction files. Git also shows no change to the
+**125 of the 126 fingerprinted original files** are unchanged, covering published
+results, the paper, presentation, original submission copies, demo assets, saved
+runs, split lists and original prediction files. The one authorized change is
+`Phase-4-Submission/README.md`, which now lists the added supplementary PDF. Git also shows no change to the
 original model/training/evaluation code, category configuration, slides, demo or
 launchers. The walkthrough, datasets, saved models and raw logs stay ignored.
 
@@ -76,7 +81,9 @@ audit remain under `outputs/experiments/augmentation-2026-12-08/`.
 - `8527dbf` — Verify the original baseline and augmented training trial
 - `0e9aed4` — Compare augmented models with the original results fairly
 - `5d950d8` — Record all six augmented models before test evaluation
-- The final report commit, titled **Report augmentation results and add a separate paper supplement**, contains this verification, the completed reports and navigation updates.
+- `ee98d8e` — Report augmentation results and add a separate paper supplement
+- A subsequent commit titled **Include the augmentation addendum in the submission package** adds its PDF copy, documentation and the matching-copy check.
 
-All commit messages use a title only. The branch remains available for review;
-no merge, Canvas submission or outside communication was performed.
+All commit messages use a title only. Publication and merging were authorized
+after the experiment was complete. No Canvas upload or messages to the course
+team were performed.

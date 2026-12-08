@@ -71,6 +71,7 @@ explain the current status and establish which improvement is wanted.
 | [docs/setup.md](docs/setup.md) and [docs/data-downloads.md](docs/data-downloads.md) | Environment setup, dataset sources, and local data preparation. |
 | [docs/training.md](docs/training.md) and [docs/evaluation.md](docs/evaluation.md) | Commands, saved outputs, checkpoint checks, and evaluation procedure. |
 | [docs/optional-experiments.md](docs/optional-experiments.md) | Separate augmentation and PlantDoc-training experiments; these are optional follow-ups. |
+| [docs/augmentation-followup/](docs/augmentation-followup/README.md) | Completed three-seed augmentation comparison, saved evidence and a separate paper addendum. |
 | [plant_disease/](plant_disease/) | Model, image loading, training, verification, evaluation, and report-generation code. |
 | [scripts/](scripts/) | Setup/data preparation and inspection scripts, plus the earlier dataset-analysis notebooks. |
 | [tests/](tests/) | Automated checks, including small synthetic training/evaluation tests. |
@@ -99,6 +100,16 @@ Later code supports optional augmentation and optional PlantDoc training.
 **Having those options implemented does not mean those experiments were run or
 that they improved accuracy.** Synthetic test scores are software checks, not
 plant-disease research results.
+
+The December 8 augmentation-only follow-up has now been measured separately:
+`basic-v1` modestly improved frozen-model PlantDoc accuracy, but did not consistently
+improve fine-tuned performance. Both models had lower mean PlantVillage accuracy.
+See `docs/augmentation-followup/` for all seeds, checks and the optional addendum;
+local runs are under `outputs/experiments/augmentation-2026-12-08/`. This does not
+change the original paper or demo models. The submission package includes a
+separate copy of the addendum PDF, checked against its source in docs/. Do not replace
+their checkpoints with the new weights or start another recipe without a new
+experiment request. PlantDoc training was not part of this follow-up.
 
 - Keep the submitted PDF and original experiment evidence intact. Propose paper
   revisions separately; an updated Markdown draft does not update the submitted

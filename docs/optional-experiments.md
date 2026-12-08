@@ -4,6 +4,11 @@ The submitted comparison used PlantVillage training images and **no random
 augmentation**. That remains the default. The options below prepare separate
 experiments; their availability is not evidence that they improve accuracy.
 
+The separate [December 8 augmentation follow-up](augmentation-followup/README.md)
+has now tested `basic-v1` across all three original seeds. It found a modest
+frozen-model PlantDoc gain with tradeoffs, not a solution to the domain gap.
+The original paper and demo remain unchanged; PlantDoc training was not tested.
+
 | Option | What changes |
 | --- | --- |
 | `--augmentation none` (default) | No random image changes. RGB conversion, resizing, padding, and normalization still happen. |

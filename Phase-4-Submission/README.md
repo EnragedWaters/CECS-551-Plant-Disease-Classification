@@ -4,8 +4,14 @@
 
 - **repository-link.txt** — the GitHub repository link only.
 - **Phase-4-Plant-Disease-Classification.pdf** — the six-page IEEE paper.
+- **Augmentation-Followup-Addendum.pdf** — the three-page supplementary experiment, including all three seeds, measured tradeoffs and limitations. Include it alongside the original paper when updating the submission.
 
 Use the upload slots in the current Canvas assignment.
+
+The addendum tests training augmentation separately: frozen-model PlantDoc accuracy
+improved modestly, while the fine-tuned model showed no consistent benefit. It
+does not replace the original paper or claim the dataset gap is solved. Its
+editable source and full evidence are in [the follow-up folder](../docs/augmentation-followup/README.md).
 
 ## Presentation files
 
@@ -21,6 +27,8 @@ The [demo guide](../docs/presentation/demo-guide.md) also gives the local offlin
 
 These files match the paper in `docs/phase4-report/` and the current slides in
 `docs/presentation/`. Refresh the corresponding copy here if either changes.
+The addendum matches `docs/augmentation-followup/Augmentation-Followup-Addendum.pdf`;
+the project checks detect if either copy changes without the other.
 
 The deck uses selected photographs to illustrate the project; the results chart
 reports the full evaluation. Check the Google Slides import and rehearse before

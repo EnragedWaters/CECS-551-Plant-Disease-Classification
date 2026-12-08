@@ -1,0 +1,7564 @@
+{
+  "scope": "Exploratory follow-up on the original, previously examined test images",
+  "seeds": [
+    551,
+    552,
+    553
+  ],
+  "recipe": {
+    "name": "basic-v1",
+    "applies_to": "training only",
+    "order": [
+      "random_resized_crop",
+      "horizontal_flip",
+      "rotation",
+      "color_jitter"
+    ],
+    "random_resized_crop": {
+      "size": 224,
+      "scale": [
+        0.7,
+        1.0
+      ],
+      "ratio": [
+        0.75,
+        1.3333333333333333
+      ],
+      "interpolation": "bilinear",
+      "antialias": true
+    },
+    "horizontal_flip": {
+      "p": 0.5
+    },
+    "rotation": {
+      "degrees": [
+        -20,
+        20
+      ],
+      "interpolation": "nearest",
+      "expand": false,
+      "fill": [
+        124,
+        116,
+        104
+      ]
+    },
+    "color_jitter": {
+      "brightness": 0.25,
+      "contrast": 0.25,
+      "saturation": 0.25,
+      "hue": 0.05
+    }
+  },
+  "matched_run_evidence": [
+    {
+      "seed": 551,
+      "experiment": "baseline",
+      "run_json_sha256": "4b64cd831c3dfd76593ff04309cedf388cc2aad2a7fa66e0283e1a4605650302",
+      "comparison_json_sha256": "f2c309a5fd7e1ef83b7daf5c5c8fabb3416f1db7a4a69b43b6f4f91c52ebafa6"
+    },
+    {
+      "seed": 551,
+      "experiment": "augmented",
+      "run_json_sha256": "49c0db4715d832cb4f8a56626a0589552a31a920e3f6006040fea5db28f78496",
+      "comparison_json_sha256": "f3a1873acbe0865c177ac3a2d4f1c3b066183bf1725dae1fc862a6f375adae55"
+    },
+    {
+      "seed": 552,
+      "experiment": "baseline",
+      "run_json_sha256": "26883d1998a4431d31a06b7657bed9c66ae6aa0ce6edb77b1542df4b08a278a2",
+      "comparison_json_sha256": "3f88ee004173587d4e2ed27562dbe032fe0b56559c5b625764cfe1b2c0a885ee"
+    },
+    {
+      "seed": 552,
+      "experiment": "augmented",
+      "run_json_sha256": "57325852aec3f29a34847ade8bbdaad3af8b3a95983a887007a3cb74137c7ece",
+      "comparison_json_sha256": "c116b1b3ddfb1634f29ba7c408da8e70207753f01543df5ca4ae2d11641e7f4c"
+    },
+    {
+      "seed": 553,
+      "experiment": "baseline",
+      "run_json_sha256": "8042aa4d64732bdb8b18b11b28ae4eb7cafad83e002d33cee4e2c15811c5dc27",
+      "comparison_json_sha256": "583d6e6985d5817f3ded3f46a0f2baf228ecd7cf6e86a1d193273af974ddc983"
+    },
+    {
+      "seed": 553,
+      "experiment": "augmented",
+      "run_json_sha256": "8dfacfac270496af4a7c16041ce4dcc2e152a18fcf2fb57066687cb2304b2c79",
+      "comparison_json_sha256": "955ac3b9332c3b93441c098ba459a6693f5093ed4b9babac565e81eeac2dc5d3"
+    }
+  ],
+  "category_count": 22,
+  "split_counts": {
+    "train": 18023,
+    "validation": 4529,
+    "source_test": 5487,
+    "target_test": 183
+  },
+  "rows": [
+    {
+      "seed": 551,
+      "mode": "frozen",
+      "split": "source_test",
+      "images": 5487,
+      "baseline_accuracy": 0.9766721341352287,
+      "augmented_accuracy": 0.960816475305267,
+      "delta_accuracy": -0.01585565882996165,
+      "baseline_macro_f1": 0.9752836151357948,
+      "augmented_macro_f1": 0.9610183746144522,
+      "delta_macro_f1": -0.014265240521342593
+    },
+    {
+      "seed": 552,
+      "mode": "frozen",
+      "split": "source_test",
+      "images": 5487,
+      "baseline_accuracy": 0.9748496446145435,
+      "augmented_accuracy": 0.9637324585383634,
+      "delta_accuracy": -0.011117186076180063,
+      "baseline_macro_f1": 0.9729830630844231,
+      "augmented_macro_f1": 0.961230407834083,
+      "delta_macro_f1": -0.011752655250340083
+    },
+    {
+      "seed": 553,
+      "mode": "frozen",
+      "split": "source_test",
+      "images": 5487,
+      "baseline_accuracy": 0.9763076362310916,
+      "augmented_accuracy": 0.9626389648259522,
+      "delta_accuracy": -0.013668671405139388,
+      "baseline_macro_f1": 0.9756416591263953,
+      "augmented_macro_f1": 0.9611434919977959,
+      "delta_macro_f1": -0.014498167128599415
+    },
+    {
+      "seed": 551,
+      "mode": "frozen",
+      "split": "target_test",
+      "images": 183,
+      "baseline_accuracy": 0.22404371584699453,
+      "augmented_accuracy": 0.2568306010928962,
+      "delta_accuracy": 0.03278688524590165,
+      "baseline_macro_f1": 0.18462152586352332,
+      "augmented_macro_f1": 0.2209367071758737,
+      "delta_macro_f1": 0.03631518131235037
+    },
+    {
+      "seed": 552,
+      "mode": "frozen",
+      "split": "target_test",
+      "images": 183,
+      "baseline_accuracy": 0.22404371584699453,
+      "augmented_accuracy": 0.22950819672131148,
+      "delta_accuracy": 0.005464480874316946,
+      "baseline_macro_f1": 0.19291285911007466,
+      "augmented_macro_f1": 0.200622651167949,
+      "delta_macro_f1": 0.007709792057874337
+    },
+    {
+      "seed": 553,
+      "mode": "frozen",
+      "split": "target_test",
+      "images": 183,
+      "baseline_accuracy": 0.20218579234972678,
+      "augmented_accuracy": 0.24043715846994534,
+      "delta_accuracy": 0.038251366120218566,
+      "baseline_macro_f1": 0.17691844919786096,
+      "augmented_macro_f1": 0.20943426892816944,
+      "delta_macro_f1": 0.03251581973030848
+    },
+    {
+      "seed": 551,
+      "mode": "finetune",
+      "split": "source_test",
+      "images": 5487,
+      "baseline_accuracy": 0.9925277929651904,
+      "augmented_accuracy": 0.9874248223072717,
+      "delta_accuracy": -0.0051029706579187595,
+      "baseline_macro_f1": 0.9915791573968633,
+      "augmented_macro_f1": 0.9865657541692214,
+      "delta_macro_f1": -0.005013403227641877
+    },
+    {
+      "seed": 552,
+      "mode": "finetune",
+      "split": "source_test",
+      "images": 5487,
+      "baseline_accuracy": 0.9916165482048478,
+      "augmented_accuracy": 0.9899763076362311,
+      "delta_accuracy": -0.0016402405686166688,
+      "baseline_macro_f1": 0.9914672250524057,
+      "augmented_macro_f1": 0.9886161492695241,
+      "delta_macro_f1": -0.0028510757828815736
+    },
+    {
+      "seed": 553,
+      "mode": "finetune",
+      "split": "source_test",
+      "images": 5487,
+      "baseline_accuracy": 0.9879715691634773,
+      "augmented_accuracy": 0.9894295607800255,
+      "delta_accuracy": 0.0014579916165482487,
+      "baseline_macro_f1": 0.986617253769117,
+      "augmented_macro_f1": 0.9855595719631883,
+      "delta_macro_f1": -0.0010576818059286897
+    },
+    {
+      "seed": 551,
+      "mode": "finetune",
+      "split": "target_test",
+      "images": 183,
+      "baseline_accuracy": 0.23497267759562843,
+      "augmented_accuracy": 0.2677595628415301,
+      "delta_accuracy": 0.03278688524590165,
+      "baseline_macro_f1": 0.22395159204702758,
+      "augmented_macro_f1": 0.22545730944818063,
+      "delta_macro_f1": 0.001505717401153045
+    },
+    {
+      "seed": 552,
+      "mode": "finetune",
+      "split": "target_test",
+      "images": 183,
+      "baseline_accuracy": 0.2786885245901639,
+      "augmented_accuracy": 0.23497267759562843,
+      "delta_accuracy": -0.043715846994535484,
+      "baseline_macro_f1": 0.2419349589804135,
+      "augmented_macro_f1": 0.19590386320401995,
+      "delta_macro_f1": -0.046031095776393555
+    },
+    {
+      "seed": 553,
+      "mode": "finetune",
+      "split": "target_test",
+      "images": 183,
+      "baseline_accuracy": 0.26229508196721313,
+      "augmented_accuracy": 0.26229508196721313,
+      "delta_accuracy": 0.0,
+      "baseline_macro_f1": 0.22968731728758465,
+      "augmented_macro_f1": 0.2238380589194531,
+      "delta_macro_f1": -0.005849258368131549
+    }
+  ],
+  "aggregates": [
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "metric": "accuracy",
+      "baseline": {
+        "values": [
+          0.9766721341352287,
+          0.9748496446145435,
+          0.9763076362310916
+        ],
+        "mean": 0.9759431383269546,
+        "sample_standard_deviation": 0.0009643708077508648
+      },
+      "augmented": {
+        "values": [
+          0.960816475305267,
+          0.9637324585383634,
+          0.9626389648259522
+        ],
+        "mean": 0.9623959662231942,
+        "sample_standard_deviation": 0.0014731007415080513
+      },
+      "delta": {
+        "values": [
+          -0.01585565882996165,
+          -0.011117186076180063,
+          -0.013668671405139388
+        ],
+        "mean": -0.013547172103760366,
+        "sample_standard_deviation": 0.0023715717509194835
+      }
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "metric": "macro_f1",
+      "baseline": {
+        "values": [
+          0.9752836151357948,
+          0.9729830630844231,
+          0.9756416591263953
+        ],
+        "mean": 0.974636112448871,
+        "sample_standard_deviation": 0.0014427328324321598
+      },
+      "augmented": {
+        "values": [
+          0.9610183746144522,
+          0.961230407834083,
+          0.9611434919977959
+        ],
+        "mean": 0.961130758148777,
+        "sample_standard_deviation": 0.00010658862387646865
+      },
+      "delta": {
+        "values": [
+          -0.014265240521342593,
+          -0.011752655250340083,
+          -0.014498167128599415
+        ],
+        "mean": -0.01350535430009403,
+        "sample_standard_deviation": 0.0015223433155331081
+      }
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "metric": "accuracy",
+      "baseline": {
+        "values": [
+          0.22404371584699453,
+          0.22404371584699453,
+          0.20218579234972678
+        ],
+        "mean": 0.2167577413479053,
+        "sample_standard_deviation": 0.012619678015073785
+      },
+      "augmented": {
+        "values": [
+          0.2568306010928962,
+          0.22950819672131148,
+          0.24043715846994534
+        ],
+        "mean": 0.24225865209471767,
+        "sample_standard_deviation": 0.013751975291932152
+      },
+      "delta": {
+        "values": [
+          0.03278688524590165,
+          0.005464480874316946,
+          0.038251366120218566
+        ],
+        "mean": 0.025500910746812388,
+        "sample_standard_deviation": 0.01756584838067933
+      }
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "metric": "macro_f1",
+      "baseline": {
+        "values": [
+          0.18462152586352332,
+          0.19291285911007466,
+          0.17691844919786096
+        ],
+        "mean": 0.1848176113904863,
+        "sample_standard_deviation": 0.007999007704733963
+      },
+      "augmented": {
+        "values": [
+          0.2209367071758737,
+          0.200622651167949,
+          0.20943426892816944
+        ],
+        "mean": 0.21033120909066405,
+        "sample_standard_deviation": 0.010186687102026701
+      },
+      "delta": {
+        "values": [
+          0.03631518131235037,
+          0.007709792057874337,
+          0.03251581973030848
+        ],
+        "mean": 0.02551359770017773,
+        "sample_standard_deviation": 0.015535134650831306
+      }
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "metric": "accuracy",
+      "baseline": {
+        "values": [
+          0.9925277929651904,
+          0.9916165482048478,
+          0.9879715691634773
+        ],
+        "mean": 0.9907053034445051,
+        "sample_standard_deviation": 0.0024109270193772565
+      },
+      "augmented": {
+        "values": [
+          0.9874248223072717,
+          0.9899763076362311,
+          0.9894295607800255
+        ],
+        "mean": 0.9889435635745094,
+        "sample_standard_deviation": 0.0013433779471172253
+      },
+      "delta": {
+        "values": [
+          -0.0051029706579187595,
+          -0.0016402405686166688,
+          0.0014579916165482487
+        ],
+        "mean": -0.0017617398699957265,
+        "sample_standard_deviation": 0.0032821681937282745
+      }
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "metric": "macro_f1",
+      "baseline": {
+        "values": [
+          0.9915791573968633,
+          0.9914672250524057,
+          0.986617253769117
+        ],
+        "mean": 0.989887878739462,
+        "sample_standard_deviation": 0.0028329971734749517
+      },
+      "augmented": {
+        "values": [
+          0.9865657541692214,
+          0.9886161492695241,
+          0.9855595719631883
+        ],
+        "mean": 0.986913825133978,
+        "sample_standard_deviation": 0.001557732728930625
+      },
+      "delta": {
+        "values": [
+          -0.005013403227641877,
+          -0.0028510757828815736,
+          -0.0010576818059286897
+        ],
+        "mean": -0.002974053605484047,
+        "sample_standard_deviation": 0.0019807260411751
+      }
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "metric": "accuracy",
+      "baseline": {
+        "values": [
+          0.23497267759562843,
+          0.2786885245901639,
+          0.26229508196721313
+        ],
+        "mean": 0.2586520947176685,
+        "sample_standard_deviation": 0.022084436526379113
+      },
+      "augmented": {
+        "values": [
+          0.2677595628415301,
+          0.23497267759562843,
+          0.26229508196721313
+        ],
+        "mean": 0.2550091074681239,
+        "sample_standard_deviation": 0.017565848380679337
+      },
+      "delta": {
+        "values": [
+          0.03278688524590165,
+          -0.043715846994535484,
+          0.0
+        ],
+        "mean": -0.0036429872495446123,
+        "sample_standard_deviation": 0.038381252287259505
+      }
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "metric": "macro_f1",
+      "baseline": {
+        "values": [
+          0.22395159204702758,
+          0.2419349589804135,
+          0.22968731728758465
+        ],
+        "mean": 0.2318579561050086,
+        "sample_standard_deviation": 0.009186083290607603
+      },
+      "augmented": {
+        "values": [
+          0.22545730944818063,
+          0.19590386320401995,
+          0.2238380589194531
+        ],
+        "mean": 0.21506641052388456,
+        "sample_standard_deviation": 0.01661499045766304
+      },
+      "delta": {
+        "values": [
+          0.001505717401153045,
+          -0.046031095776393555,
+          -0.005849258368131549
+        ],
+        "mean": -0.01679154558112402,
+        "sample_standard_deviation": 0.025587836736581618
+      }
+    }
+  ],
+  "error_patterns": [
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Apple___healthy",
+      "baseline_counts": [
+        3,
+        2,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        3,
+        3
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 2,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": 1.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Peach___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Tomato___Bacterial_spot",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        2,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": 0.33333333333333326
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": -1.3333333333333335
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        2,
+        2
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": 0.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 2,
+      "delta_mean": 1.3333333333333335
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Peach___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 2,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Tomato___Bacterial_spot",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Apple___Apple_scab",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Grape___Black_rot",
+      "predicted_category": "Tomato___Bacterial_spot",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        2,
+        2
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": 1.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Grape___Black_rot",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Potato___Early_blight",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        1,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 2,
+      "delta_mean": 1.3333333333333335
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Apple___healthy",
+      "baseline_counts": [
+        2,
+        2,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -1.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        7,
+        6,
+        10
+      ],
+      "augmented_counts": [
+        6,
+        7,
+        7
+      ],
+      "baseline_mean": 7.666666666666667,
+      "augmented_mean": 6.666666666666667,
+      "delta_mean": -1.0
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        12,
+        8,
+        8
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 9.333333333333334,
+      "delta_mean": 8.333333333333334
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        0,
+        2,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0,
+      "delta_mean": -0.6666666666666666
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Strawberry___healthy",
+      "baseline_counts": [
+        2,
+        4,
+        2
+      ],
+      "augmented_counts": [
+        2,
+        3,
+        2
+      ],
+      "baseline_mean": 2.6666666666666665,
+      "augmented_mean": 2.3333333333333335,
+      "delta_mean": -0.33333333333333304
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Tomato___Tomato_mosaic_virus",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        3,
+        2
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": 1.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Tomato___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        2,
+        2
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": 1.0
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Apple___healthy",
+      "baseline_counts": [
+        1,
+        2,
+        3
+      ],
+      "augmented_counts": [
+        6,
+        5,
+        7
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 6,
+      "delta_mean": 4
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        2,
+        8,
+        9
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 6.333333333333333,
+      "delta_mean": 6.333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        6,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 2.6666666666666665,
+      "delta_mean": 2.6666666666666665
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        2,
+        1,
+        2
+      ],
+      "augmented_counts": [
+        18,
+        9,
+        9
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 12,
+      "delta_mean": 10.333333333333334
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        0,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        5,
+        3,
+        4
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 4,
+      "delta_mean": 3.6666666666666665
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Tomato___Bacterial_spot",
+      "baseline_counts": [
+        0,
+        2,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        6,
+        6
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 4.666666666666667,
+      "delta_mean": 3.666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        3,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": 1.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Tomato___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        2
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Apple___Apple_scab",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        3,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        17,
+        2,
+        2
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 7,
+      "delta_mean": 5.333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        5,
+        1,
+        4
+      ],
+      "augmented_counts": [
+        8,
+        3,
+        3
+      ],
+      "baseline_mean": 3.3333333333333335,
+      "augmented_mean": 4.666666666666667,
+      "delta_mean": 1.3333333333333335
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Apple___Apple_scab",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        8,
+        8,
+        7
+      ],
+      "augmented_counts": [
+        7,
+        7,
+        7
+      ],
+      "baseline_mean": 7.666666666666667,
+      "augmented_mean": 7,
+      "delta_mean": -0.666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Tomato___Bacterial_spot",
+      "baseline_counts": [
+        5,
+        7,
+        7
+      ],
+      "augmented_counts": [
+        2,
+        6,
+        6
+      ],
+      "baseline_mean": 6.333333333333333,
+      "augmented_mean": 4.666666666666667,
+      "delta_mean": -1.666666666666666
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        13,
+        14,
+        17
+      ],
+      "augmented_counts": [
+        11,
+        11,
+        11
+      ],
+      "baseline_mean": 14.666666666666666,
+      "augmented_mean": 11,
+      "delta_mean": -3.666666666666666
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        2,
+        3,
+        4
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 3,
+      "delta_mean": 3
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        5,
+        10,
+        11
+      ],
+      "augmented_counts": [
+        10,
+        11,
+        12
+      ],
+      "baseline_mean": 8.666666666666666,
+      "augmented_mean": 11,
+      "delta_mean": 2.333333333333334
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Tomato___Tomato_mosaic_virus",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": -0.33333333333333337
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Tomato___healthy",
+      "baseline_counts": [
+        5,
+        6,
+        4
+      ],
+      "augmented_counts": [
+        4,
+        7,
+        6
+      ],
+      "baseline_mean": 5,
+      "augmented_mean": 5.666666666666667,
+      "delta_mean": 0.666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": -0.33333333333333337
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        2,
+        2
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": 0.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Tomato___Bacterial_spot",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        6,
+        5,
+        3
+      ],
+      "augmented_counts": [
+        17,
+        10,
+        10
+      ],
+      "baseline_mean": 4.666666666666667,
+      "augmented_mean": 12.333333333333334,
+      "delta_mean": 7.666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        1,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        4,
+        6
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 3.6666666666666665,
+      "delta_mean": 3.0
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        3,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        2,
+        3,
+        3
+      ],
+      "baseline_mean": 2.3333333333333335,
+      "augmented_mean": 2.6666666666666665,
+      "delta_mean": 0.33333333333333304
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Tomato___Tomato_mosaic_virus",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 2,
+      "delta_mean": 2
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Tomato___healthy",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 2,
+      "delta_mean": 1.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        0,
+        3,
+        3
+      ],
+      "augmented_counts": [
+        2,
+        0,
+        0
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": -1.3333333333333335
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        4,
+        4,
+        5
+      ],
+      "augmented_counts": [
+        5,
+        2,
+        2
+      ],
+      "baseline_mean": 4.333333333333333,
+      "augmented_mean": 3,
+      "delta_mean": -1.333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Tomato___Tomato_mosaic_virus",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": -0.33333333333333337
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        3,
+        3,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 2.3333333333333335,
+      "augmented_mean": 1,
+      "delta_mean": -1.3333333333333335
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___Bacterial_spot",
+      "baseline_counts": [
+        2,
+        6,
+        3
+      ],
+      "augmented_counts": [
+        1,
+        2,
+        2
+      ],
+      "baseline_mean": 3.6666666666666665,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": -1.9999999999999998
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        2,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        4,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 2,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        9,
+        11,
+        12
+      ],
+      "augmented_counts": [
+        7,
+        9,
+        9
+      ],
+      "baseline_mean": 10.666666666666666,
+      "augmented_mean": 8.333333333333334,
+      "delta_mean": -2.333333333333332
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        7,
+        7,
+        6
+      ],
+      "augmented_counts": [
+        8,
+        10,
+        11
+      ],
+      "baseline_mean": 6.666666666666667,
+      "augmented_mean": 9.666666666666666,
+      "delta_mean": 2.999999999999999
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___Tomato_mosaic_virus",
+      "baseline_counts": [
+        2,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        6,
+        6
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 4.666666666666667,
+      "delta_mean": 3.333333333333334
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        2,
+        2
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": 1.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -0.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        2,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": -0.33333333333333337
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "source_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 1,
+      "delta_mean": 0.33333333333333337
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        2,
+        3,
+        2
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        3
+      ],
+      "baseline_mean": 2.3333333333333335,
+      "augmented_mean": 2.3333333333333335,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        2,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -1.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        4,
+        4,
+        5
+      ],
+      "augmented_counts": [
+        3,
+        3,
+        3
+      ],
+      "baseline_mean": 4.333333333333333,
+      "augmented_mean": 3,
+      "delta_mean": -1.333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 2,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        2,
+        2,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        2,
+        2
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": -0.3333333333333335
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        2
+      ],
+      "augmented_counts": [
+        4,
+        2,
+        2
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 2.6666666666666665,
+      "delta_mean": 1.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        1,
+        2,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        1,
+        1
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        3,
+        3,
+        4
+      ],
+      "augmented_counts": [
+        2,
+        4,
+        4
+      ],
+      "baseline_mean": 3.3333333333333335,
+      "augmented_mean": 3.3333333333333335,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Apple___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 1,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 1,
+      "delta_mean": 0.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        3,
+        4,
+        4
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 3.6666666666666665,
+      "augmented_mean": 2,
+      "delta_mean": -1.6666666666666665
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Apple___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        4,
+        4,
+        4
+      ],
+      "augmented_counts": [
+        4,
+        4,
+        4
+      ],
+      "baseline_mean": 4,
+      "augmented_mean": 4,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        3,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 2.3333333333333335,
+      "augmented_mean": 2,
+      "delta_mean": -0.3333333333333335
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": 0.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "predicted_category": "Squash___Powdery_mildew",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 0,
+      "delta_mean": -2
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Grape___Black_rot",
+      "predicted_category": "Squash___Powdery_mildew",
+      "baseline_counts": [
+        1,
+        2,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 1,
+      "delta_mean": -0.33333333333333326
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Grape___Black_rot",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        0,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 1,
+      "delta_mean": 0.33333333333333337
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Grape___Black_rot",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Grape___healthy",
+      "predicted_category": "Apple___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Grape___healthy",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -0.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Grape___healthy",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        4,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 1,
+      "delta_mean": -0.33333333333333326
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Grape___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        2,
+        7,
+        8
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 5.666666666666667,
+      "augmented_mean": 2,
+      "delta_mean": -3.666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Peach___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        6,
+        5,
+        5
+      ],
+      "augmented_counts": [
+        4,
+        5,
+        5
+      ],
+      "baseline_mean": 5.333333333333333,
+      "augmented_mean": 4.666666666666667,
+      "delta_mean": -0.6666666666666661
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Peach___healthy",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Peach___healthy",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 2,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        4,
+        5,
+        5
+      ],
+      "augmented_counts": [
+        5,
+        4,
+        4
+      ],
+      "baseline_mean": 4.666666666666667,
+      "augmented_mean": 4.333333333333333,
+      "delta_mean": -0.3333333333333339
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Potato___Early_blight",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Potato___Early_blight",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        3,
+        3,
+        3
+      ],
+      "augmented_counts": [
+        3,
+        3,
+        3
+      ],
+      "baseline_mean": 3,
+      "augmented_mean": 3,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Potato___Early_blight",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        2,
+        1,
+        2
+      ],
+      "augmented_counts": [
+        3,
+        3,
+        3
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 3,
+      "delta_mean": 1.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        4,
+        4,
+        4
+      ],
+      "augmented_counts": [
+        4,
+        4,
+        4
+      ],
+      "baseline_mean": 4,
+      "augmented_mean": 4,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        2,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": 1.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        5,
+        5,
+        5
+      ],
+      "augmented_counts": [
+        4,
+        3,
+        4
+      ],
+      "baseline_mean": 5,
+      "augmented_mean": 3.6666666666666665,
+      "delta_mean": -1.3333333333333335
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        2,
+        2,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        3,
+        3
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 2.6666666666666665,
+      "delta_mean": 0.9999999999999998
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        4,
+        4,
+        4
+      ],
+      "augmented_counts": [
+        3,
+        3,
+        3
+      ],
+      "baseline_mean": 4,
+      "augmented_mean": 3,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        1,
+        1,
+        2
+      ],
+      "augmented_counts": [
+        2,
+        1,
+        1
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Squash___Powdery_mildew",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        4,
+        4,
+        4
+      ],
+      "augmented_counts": [
+        4,
+        4,
+        4
+      ],
+      "baseline_mean": 4,
+      "augmented_mean": 4,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Squash___Powdery_mildew",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Squash___Powdery_mildew",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Strawberry___healthy",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        3,
+        3,
+        3
+      ],
+      "augmented_counts": [
+        3,
+        3,
+        3
+      ],
+      "baseline_mean": 3,
+      "augmented_mean": 3,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Strawberry___healthy",
+      "predicted_category": "Raspberry___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Strawberry___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        4,
+        4,
+        4
+      ],
+      "augmented_counts": [
+        4,
+        4,
+        4
+      ],
+      "baseline_mean": 4,
+      "augmented_mean": 4,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Apple___Apple_scab",
+      "baseline_counts": [
+        0,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0,
+      "delta_mean": -0.6666666666666666
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        2,
+        2
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": 0.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        2,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        1,
+        1
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        3,
+        3,
+        3
+      ],
+      "augmented_counts": [
+        3,
+        3,
+        3
+      ],
+      "baseline_mean": 3,
+      "augmented_mean": 3,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 2,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 1,
+      "delta_mean": 0.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        2,
+        1,
+        2
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        1
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        1,
+        1,
+        3
+      ],
+      "augmented_counts": [
+        1,
+        4,
+        3
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 2.6666666666666665,
+      "delta_mean": 0.9999999999999998
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 1,
+      "delta_mean": 0.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Squash___Powdery_mildew",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 2,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        1,
+        1,
+        2
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 1,
+      "delta_mean": -0.33333333333333326
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 2,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        4,
+        3,
+        3
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 3.3333333333333335,
+      "delta_mean": 1.3333333333333335
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        4,
+        4,
+        4
+      ],
+      "augmented_counts": [
+        2,
+        3,
+        3
+      ],
+      "baseline_mean": 4,
+      "augmented_mean": 2.6666666666666665,
+      "delta_mean": -1.3333333333333335
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        4,
+        3,
+        4
+      ],
+      "augmented_counts": [
+        3,
+        2,
+        2
+      ],
+      "baseline_mean": 3.6666666666666665,
+      "augmented_mean": 2.3333333333333335,
+      "delta_mean": -1.333333333333333
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Squash___Powdery_mildew",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": -0.33333333333333337
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        1,
+        2,
+        1
+      ],
+      "augmented_counts": [
+        3,
+        3,
+        3
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 3,
+      "delta_mean": 1.6666666666666667
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 2,
+      "delta_mean": 2
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 1,
+      "delta_mean": -1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 2,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "frozen",
+      "split": "target_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        4,
+        4,
+        4
+      ],
+      "augmented_counts": [
+        3,
+        3,
+        3
+      ],
+      "baseline_mean": 4,
+      "augmented_mean": 3,
+      "delta_mean": -1
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Apple___healthy",
+      "baseline_counts": [
+        1,
+        4,
+        2
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        5
+      ],
+      "baseline_mean": 2.3333333333333335,
+      "augmented_mean": 3,
+      "delta_mean": 0.6666666666666665
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Peach___healthy",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        1
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0,
+      "delta_mean": -0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Apple___Apple_scab",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        0,
+        1,
+        4
+      ],
+      "augmented_counts": [
+        9,
+        4,
+        0
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 4.333333333333333,
+      "delta_mean": 2.666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        2
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0,
+      "delta_mean": -0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Peach___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 1,
+      "delta_mean": 0.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Tomato___Bacterial_spot",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Apple___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        0,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        1,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        0,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Grape___Black_rot",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Peach___healthy",
+      "predicted_category": "Apple___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Peach___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        2,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        10,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 3.3333333333333335,
+      "delta_mean": 3.3333333333333335
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Peach___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Potato___Early_blight",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Apple___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        5,
+        5,
+        3
+      ],
+      "augmented_counts": [
+        7,
+        6,
+        4
+      ],
+      "baseline_mean": 4.333333333333333,
+      "augmented_mean": 5.666666666666667,
+      "delta_mean": 1.333333333333334
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        1,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        4,
+        2
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 2.3333333333333335,
+      "delta_mean": 1.666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Strawberry___healthy",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Tomato___Tomato_mosaic_virus",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        4
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": 1.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Tomato___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Apple___healthy",
+      "baseline_counts": [
+        2,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        5,
+        4,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 3,
+      "delta_mean": 3
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Peach___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Squash___Powdery_mildew",
+      "baseline_counts": [
+        0,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0,
+      "delta_mean": -0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Tomato___Tomato_mosaic_virus",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Squash___Powdery_mildew",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Squash___Powdery_mildew",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        3,
+        6,
+        2
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 3.6666666666666665,
+      "delta_mean": 3.333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": -0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        3,
+        1,
+        2
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -1.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        1,
+        0,
+        2
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        2,
+        2,
+        5
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        1
+      ],
+      "baseline_mean": 3,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": -2.3333333333333335
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Tomato___Bacterial_spot",
+      "baseline_counts": [
+        2,
+        3,
+        4
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        3
+      ],
+      "baseline_mean": 3,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": -1.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        2,
+        5,
+        5
+      ],
+      "augmented_counts": [
+        4,
+        0,
+        4
+      ],
+      "baseline_mean": 4,
+      "augmented_mean": 2.6666666666666665,
+      "delta_mean": -1.3333333333333335
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        2,
+        5,
+        4
+      ],
+      "augmented_counts": [
+        1,
+        3,
+        6
+      ],
+      "baseline_mean": 3.6666666666666665,
+      "augmented_mean": 3.3333333333333335,
+      "delta_mean": -0.33333333333333304
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Tomato___Tomato_mosaic_virus",
+      "baseline_counts": [
+        1,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 1,
+      "delta_mean": 0.33333333333333337
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Tomato___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        0,
+        1,
+        9
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 3.3333333333333335,
+      "augmented_mean": 0,
+      "delta_mean": -3.3333333333333335
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        4,
+        1,
+        3
+      ],
+      "augmented_counts": [
+        0,
+        2,
+        2
+      ],
+      "baseline_mean": 2.6666666666666665,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": -1.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        2
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Tomato___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        2
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -0.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        1,
+        4,
+        4
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 3,
+      "augmented_mean": 0,
+      "delta_mean": -3
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Tomato___Tomato_mosaic_virus",
+      "baseline_counts": [
+        0,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        2
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___Bacterial_spot",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        2,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        2,
+        0,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        2,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        2,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        7,
+        5,
+        2
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 4.666666666666667,
+      "delta_mean": 3.666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___Tomato_mosaic_virus",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        2
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "source_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        1,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        2,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 1,
+      "delta_mean": 0.33333333333333337
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        3,
+        3,
+        4
+      ],
+      "augmented_counts": [
+        2,
+        1,
+        2
+      ],
+      "baseline_mean": 3.3333333333333335,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": -1.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        2
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        3,
+        1,
+        2
+      ],
+      "augmented_counts": [
+        1,
+        3,
+        2
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 2,
+      "delta_mean": 0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        1,
+        3,
+        1
+      ],
+      "augmented_counts": [
+        5,
+        2,
+        2
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 3,
+      "delta_mean": 1.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___Apple_scab",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        0,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        4,
+        2,
+        1
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 2.3333333333333335,
+      "delta_mean": 1.0000000000000002
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        0,
+        1,
+        2
+      ],
+      "augmented_counts": [
+        1,
+        2,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": 0.33333333333333326
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Raspberry___healthy",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Squash___Powdery_mildew",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        1,
+        2,
+        2
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": -0.33333333333333326
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Apple___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        2,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        0,
+        1
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 1,
+      "delta_mean": -0.33333333333333326
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Apple___healthy",
+      "baseline_counts": [
+        0,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        2
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        0,
+        2,
+        0
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": -1.3333333333333335
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        2
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        1,
+        0,
+        2
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        0,
+        2,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        2,
+        2
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Tomato___Bacterial_spot",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        6,
+        4,
+        3
+      ],
+      "augmented_counts": [
+        2,
+        1,
+        0
+      ],
+      "baseline_mean": 4.333333333333333,
+      "augmented_mean": 1,
+      "delta_mean": -3.333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Blueberry___healthy",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Apple___healthy",
+      "baseline_counts": [
+        3,
+        3,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 2.3333333333333335,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -2.0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        1,
+        3,
+        3
+      ],
+      "augmented_counts": [
+        6,
+        4,
+        3
+      ],
+      "baseline_mean": 2.3333333333333335,
+      "augmented_mean": 4.333333333333333,
+      "delta_mean": 1.9999999999999996
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Peach___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        3,
+        1,
+        3
+      ],
+      "augmented_counts": [
+        2,
+        3,
+        3
+      ],
+      "baseline_mean": 2.3333333333333335,
+      "augmented_mean": 2.6666666666666665,
+      "delta_mean": 0.33333333333333304
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        2
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": -0.33333333333333337
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        2,
+        2,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        0
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": -1.0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Cherry_(including_sour)___healthy",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        0,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "predicted_category": "Squash___Powdery_mildew",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Grape___Black_rot",
+      "predicted_category": "Apple___Apple_scab",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Grape___Black_rot",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 1,
+      "delta_mean": 0.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Grape___Black_rot",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        2
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Grape___Black_rot",
+      "predicted_category": "Squash___Powdery_mildew",
+      "baseline_counts": [
+        0,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Grape___Black_rot",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        3,
+        2,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": 1.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Grape___Black_rot",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        2,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0,
+      "delta_mean": -0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Grape___healthy",
+      "predicted_category": "Apple___healthy",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Grape___healthy",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        2,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        1
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": -0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Grape___healthy",
+      "predicted_category": "Squash___Powdery_mildew",
+      "baseline_counts": [
+        0,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Grape___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        4,
+        3,
+        3
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 3.3333333333333335,
+      "augmented_mean": 2,
+      "delta_mean": -1.3333333333333335
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Peach___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        4,
+        6,
+        4
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 4.666666666666667,
+      "delta_mean": 2.666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Peach___healthy",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Peach___healthy",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 2,
+      "delta_mean": 1
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Peach___healthy",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Peach___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        1,
+        1
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": 1.0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Soybean___healthy",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Pepper,_bell___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        5,
+        5,
+        2
+      ],
+      "augmented_counts": [
+        6,
+        5,
+        4
+      ],
+      "baseline_mean": 4,
+      "augmented_mean": 5,
+      "delta_mean": 1
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Potato___Early_blight",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        2,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": 0.33333333333333326
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Potato___Early_blight",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        1,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0,
+      "delta_mean": -0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Potato___Early_blight",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        2,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Potato___Early_blight",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        3,
+        3,
+        2
+      ],
+      "augmented_counts": [
+        4,
+        2,
+        4
+      ],
+      "baseline_mean": 2.6666666666666665,
+      "augmented_mean": 3.3333333333333335,
+      "delta_mean": 0.666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Potato___Early_blight",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -1.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Cherry_(including_sour)___healthy",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        0,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        2
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Potato___Late_blight",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        4,
+        4,
+        4
+      ],
+      "augmented_counts": [
+        4,
+        4,
+        3
+      ],
+      "baseline_mean": 4,
+      "augmented_mean": 3.6666666666666665,
+      "delta_mean": -0.3333333333333335
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        0,
+        1,
+        2
+      ],
+      "augmented_counts": [
+        3,
+        3,
+        3
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 3,
+      "delta_mean": 2
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        4,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 2.6666666666666665,
+      "augmented_mean": 1,
+      "delta_mean": -1.6666666666666665
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Raspberry___healthy",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        2,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 1,
+      "delta_mean": -0.33333333333333326
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Blueberry___healthy",
+      "baseline_counts": [
+        1,
+        2,
+        3
+      ],
+      "augmented_counts": [
+        5,
+        3,
+        4
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 4,
+      "delta_mean": 2
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        4,
+        3,
+        2
+      ],
+      "augmented_counts": [
+        2,
+        3,
+        1
+      ],
+      "baseline_mean": 3,
+      "augmented_mean": 2,
+      "delta_mean": -1
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Soybean___healthy",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -1.0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Squash___Powdery_mildew",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        3,
+        1,
+        4
+      ],
+      "augmented_counts": [
+        2,
+        3,
+        2
+      ],
+      "baseline_mean": 2.6666666666666665,
+      "augmented_mean": 2.3333333333333335,
+      "delta_mean": -0.33333333333333304
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Squash___Powdery_mildew",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        0,
+        2,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        2
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Squash___Powdery_mildew",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        2,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        1,
+        1
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Strawberry___healthy",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        3,
+        3,
+        3
+      ],
+      "augmented_counts": [
+        3,
+        3,
+        3
+      ],
+      "baseline_mean": 3,
+      "augmented_mean": 3,
+      "delta_mean": 0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Strawberry___healthy",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        1,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        3,
+        3,
+        3
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 3,
+      "delta_mean": 1.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Strawberry___healthy",
+      "predicted_category": "Raspberry___healthy",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 1,
+      "delta_mean": -1
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Strawberry___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        2,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 1,
+      "delta_mean": -0.33333333333333326
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Apple___Apple_scab",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -0.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        2,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -0.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        0,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        1,
+        2
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": 1.0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        2,
+        1,
+        2
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        3
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 2.3333333333333335,
+      "delta_mean": 0.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        2,
+        3,
+        2
+      ],
+      "augmented_counts": [
+        3,
+        2,
+        2
+      ],
+      "baseline_mean": 2.3333333333333335,
+      "augmented_mean": 2.3333333333333335,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Bacterial_spot",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": -0.33333333333333337
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        5,
+        2,
+        4
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 3.6666666666666665,
+      "augmented_mean": 1,
+      "delta_mean": -2.6666666666666665
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        2
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1,
+      "delta_mean": 1
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Early_blight",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 2,
+      "delta_mean": 1.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        2,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        1,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0,
+      "delta_mean": -0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Late_blight",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        1,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 1,
+      "delta_mean": -0.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        1,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0,
+      "delta_mean": -0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        1,
+        0,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        1
+      ],
+      "baseline_mean": 0.6666666666666666,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        1,
+        3,
+        2
+      ],
+      "augmented_counts": [
+        0,
+        2,
+        2
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": -0.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        3,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        4,
+        3,
+        2
+      ],
+      "baseline_mean": 2.3333333333333335,
+      "augmented_mean": 3,
+      "delta_mean": 0.6666666666666665
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Leaf_Mold",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Apple___Apple_scab",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "baseline_counts": [
+        1,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0,
+      "delta_mean": -0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        4,
+        1,
+        3
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 2.6666666666666665,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -2.333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Potato___Early_blight",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.6666666666666666
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Squash___Powdery_mildew",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        2,
+        2,
+        3
+      ],
+      "augmented_counts": [
+        2,
+        3,
+        4
+      ],
+      "baseline_mean": 2.3333333333333335,
+      "augmented_mean": 3,
+      "delta_mean": 0.6666666666666665
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Septoria_leaf_spot",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        2,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        5,
+        4,
+        2
+      ],
+      "baseline_mean": 2,
+      "augmented_mean": 3.6666666666666665,
+      "delta_mean": 1.6666666666666665
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        3,
+        1,
+        3
+      ],
+      "augmented_counts": [
+        1,
+        2,
+        2
+      ],
+      "baseline_mean": 2.3333333333333335,
+      "augmented_mean": 1.6666666666666667,
+      "delta_mean": -0.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Potato___Late_blight",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        0
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 0,
+      "delta_mean": -1
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Squash___Powdery_mildew",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Strawberry___healthy",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        0,
+        0
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        3,
+        4,
+        3
+      ],
+      "augmented_counts": [
+        3,
+        3,
+        3
+      ],
+      "baseline_mean": 3.3333333333333335,
+      "augmented_mean": 3,
+      "delta_mean": -0.3333333333333335
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        2,
+        2,
+        1
+      ],
+      "augmented_counts": [
+        4,
+        2,
+        2
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 2.6666666666666665,
+      "delta_mean": 0.9999999999999998
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Tomato___Leaf_Mold",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        1,
+        2,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 1.3333333333333333,
+      "delta_mean": 1.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___Tomato_mosaic_virus",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        1,
+        2,
+        2
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": -1.3333333333333335
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Grape___Black_rot",
+      "baseline_counts": [
+        2,
+        1,
+        2
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1.6666666666666667,
+      "augmented_mean": 1,
+      "delta_mean": -0.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Grape___healthy",
+      "baseline_counts": [
+        0,
+        1,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        1,
+        1
+      ],
+      "baseline_mean": 0.3333333333333333,
+      "augmented_mean": 0.6666666666666666,
+      "delta_mean": 0.3333333333333333
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Pepper,_bell___healthy",
+      "baseline_counts": [
+        1,
+        1,
+        1
+      ],
+      "augmented_counts": [
+        1,
+        1,
+        1
+      ],
+      "baseline_mean": 1,
+      "augmented_mean": 1,
+      "delta_mean": 0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Tomato___Early_blight",
+      "baseline_counts": [
+        1,
+        2,
+        1
+      ],
+      "augmented_counts": [
+        2,
+        2,
+        2
+      ],
+      "baseline_mean": 1.3333333333333333,
+      "augmented_mean": 2,
+      "delta_mean": 0.6666666666666667
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Tomato___Late_blight",
+      "baseline_counts": [
+        4,
+        3,
+        4
+      ],
+      "augmented_counts": [
+        4,
+        2,
+        2
+      ],
+      "baseline_mean": 3.6666666666666665,
+      "augmented_mean": 2.6666666666666665,
+      "delta_mean": -1.0
+    },
+    {
+      "mode": "finetune",
+      "split": "target_test",
+      "true_category": "Tomato___healthy",
+      "predicted_category": "Tomato___Septoria_leaf_spot",
+      "baseline_counts": [
+        0,
+        0,
+        0
+      ],
+      "augmented_counts": [
+        0,
+        0,
+        1
+      ],
+      "baseline_mean": 0,
+      "augmented_mean": 0.3333333333333333,
+      "delta_mean": 0.3333333333333333
+    }
+  ],
+  "limits": [
+    "Three seeds share the same images; they are not independent test datasets.",
+    "Sample standard deviations describe seed variation, not confidence intervals or significance.",
+    "One combined recipe cannot identify which transform helped or harmed.",
+    "This comparison does not isolate weather, photography skill, or label ambiguity.",
+    "Original driver details were not recorded; matching recorded settings is not proof of bitwise training reproduction."
+  ],
+  "input_sha256": {
+    "baseline": "62200f646116a8b483ce5441751c6a5c0dc8e655327ee68929d90e70723ccb71",
+    "augmented": "dc665222e4d0ff580170e720b3aab9d971329a6ef85d4371d8a020bf9b1ddf3e"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "status": "selected using the recorded validation set before this evaluation",
+  "selection_rule": "minimum validation cross-entropy after warmup",
+  "seeds": [
+    551,
+    552,
+    553
+  ],
+  "categories_sha256": "260cde73666eeea4dfbb2b36b255b9e3fda0d6b12290ff8842430c3b42776fbe",
+  "split_manifest_sha256": {
+    "train.csv": "ef8252c5df0c32576c736b2b3b4b481c47b0d5f95bd0209852dc663c6e25953e",
+    "validation.csv": "c498d861ce7b71d439a487c135a39f55692d74bbbf082f558ab53b42c382a401",
+    "source_test.csv": "c2cbc52be0b14824c06961f46e027ef96cf3d5274c40cf188e45e65fd1c39faa",
+    "target_test.csv": "63d8052bd9c7aa2e1850317e9b7bce10a0bc7b9d1cd721d81cff86ef20473a67",
+    "excluded.csv": "dea8c3e92b83b0da810c1e51daf6e6dfdaba49d7ad4de73b2a7e22f0f20fe04f"
+  },
+  "checkpoints": [
+    {
+      "seed": 551,
+      "mode": "frozen",
+      "run_name": "source-seed-551",
+      "checkpoint": "frozen/best.pt",
+      "epoch": 10,
+      "sha256": "fe093c74e608cbed8420085133760bfe1dd1a1fc75ab7962fc1efc71055d06ee"
+    },
+    {
+      "seed": 551,
+      "mode": "finetune",
+      "run_name": "source-seed-551",
+      "checkpoint": "finetune/best.pt",
+      "epoch": 6,
+      "sha256": "9f0b260c3a8bbac2a2f87fa4d684f7fec74c968a65b3830be0dc8fd597d47b0c"
+    },
+    {
+      "seed": 552,
+      "mode": "frozen",
+      "run_name": "source-seed-552",
+      "checkpoint": "frozen/best.pt",
+      "epoch": 10,
+      "sha256": "72e6dbfb915e800e2cba8f00ba32076aec93de9c542ee24c2771e7ffe230222f"
+    },
+    {
+      "seed": 552,
+      "mode": "finetune",
+      "run_name": "source-seed-552",
+      "checkpoint": "finetune/best.pt",
+      "epoch": 9,
+      "sha256": "b1b5cfc605f11bb044e4ee3ded30fe01a13a5f614210f2cb9b83c6fc1522aa00"
+    },
+    {
+      "seed": 553,
+      "mode": "frozen",
+      "run_name": "source-seed-553",
+      "checkpoint": "frozen/best.pt",
+      "epoch": 9,
+      "sha256": "4dfcee6fa80ef6c9d741870da31b61068ec5766c146a61b58932127951f44e74"
+    },
+    {
+      "seed": 553,
+      "mode": "finetune",
+      "run_name": "source-seed-553",
+      "checkpoint": "finetune/best.pt",
+      "epoch": 8,
+      "sha256": "5fc03735a4db78729679773485680315a3fe39995d52bf811418ff25e56cabec"
+    }
+  ],
+  "training_data": {
+    "include_plantdoc_train": false,
+    "images_by_dataset": {
+      "train": {
+        "plantvillage": 18023
+      },
+      "validation": {
+        "plantvillage": 4529
+      }
+    }
+  },
+  "augmentation": {
+    "name": "basic-v1",
+    "applies_to": "training only",
+    "order": [
+      "random_resized_crop",
+      "horizontal_flip",
+      "rotation",
+      "color_jitter"
+    ],
+    "random_resized_crop": {
+      "size": 224,
+      "scale": [
+        0.7,
+        1.0
+      ],
+      "ratio": [
+        0.75,
+        1.3333333333333333
+      ],
+      "interpolation": "bilinear",
+      "antialias": true
+    },
+    "horizontal_flip": {
+      "p": 0.5
+    },
+    "rotation": {
+      "degrees": [
+        -20,
+        20
+      ],
+      "interpolation": "nearest",
+      "expand": false,
+      "fill": [
+        124,
+        116,
+        104
+      ]
+    },
+    "color_jitter": {
+      "brightness": 0.25,
+      "contrast": 0.25,
+      "saturation": 0.25,
+      "hue": 0.05
+    }
+  }
+}

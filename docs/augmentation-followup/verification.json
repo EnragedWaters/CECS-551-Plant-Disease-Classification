@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-08",
+  "branch": "experiment/augmentation-followup",
+  "original_base_commit": "e8b2b5f3638f9ca53335b186fe73a8abbee859be",
+  "selection_commit": "5d950d8",
+  "original_preserved_files_checked": 126,
+  "training_pairs": 3,
+  "saved_checkpoints_reloaded": 6,
+  "validation_images_per_reload": 4529,
+  "test_results": 12,
+  "source_test_images": 5487,
+  "target_test_images": 183,
+  "test_augmentation": "none",
+  "prediction_csvs_independently_audited": 24,
+  "full_local_checks": {
+    "unit_tests_run": 93,
+    "passed": 92,
+    "skipped": 1,
+    "skip_reason": "Native Windows wrapper test requires Windows runner",
+    "headless_live_and_offline_demo": "passed with invented CPU fixtures",
+    "original_saved_model_demo_preflight": "passed without opening browser"
+  },
+  "not_run": [
+    "Native Windows wrapper test was not executed locally; required CI runs separately"
+  ],
+  "pdf_pages": 3,
+  "pdf_and_chart_visually_reviewed": true,
+  "completed_processes": {
+    "augmented-trial": {
+      "exit_code": 0,
+      "elapsed_seconds": 16.2,
+      "peak_group_pss_mib": 1614.2
+    },
+    "baseline-trial-02": {
+      "exit_code": 0,
+      "elapsed_seconds": 14.2,
+      "peak_group_pss_mib": 1580.7
+    },
+    "original-demo-check": {
+      "exit_code": 0,
+      "elapsed_seconds": 4.0,
+      "peak_group_pss_mib": 576.5
+    },
+    "project-checks": {
+      "exit_code": 0,
+      "elapsed_seconds": 50.6,
+      "peak_group_pss_mib": 1277.8
+    },
+    "test-evaluation": {
+      "exit_code": 0,
+      "elapsed_seconds": 76.0,
+      "peak_group_pss_mib": 1940.7
+    },
+    "train-551": {
+      "exit_code": 0,
+      "elapsed_seconds": 1027.2,
+      "peak_group_pss_mib": 1798.8
+    },
+    "train-552": {
+      "exit_code": 0,
+      "elapsed_seconds": 1022.5,
+      "peak_group_pss_mib": 1807.2
+    },
+    "train-553": {
+      "exit_code": 0,
+      "elapsed_seconds": 1019.6,
+      "peak_group_pss_mib": 1801.5
+    },
+    "verify-551": {
+      "exit_code": 0,
+      "elapsed_seconds": 20.4,
+      "peak_group_pss_mib": 1512.5
+    },
+    "verify-552": {
+      "exit_code": 0,
+      "elapsed_seconds": 24.4,
+      "peak_group_pss_mib": 1517.7
+    },
+    "verify-553": {
+      "exit_code": 0,
+      "elapsed_seconds": 24.5,
+      "peak_group_pss_mib": 1513.0
+    },
+    "submission-project-checks": {
+      "exit_code": 0,
+      "elapsed_seconds": 50.6,
+      "peak_group_pss_mib": 1308.2
+    }
+  },
+  "aborted_qualification_attempt": {
+    "reason": "aggregate RSS limit",
+    "exit_code": -15,
+    "retained_as_success": false
+  },
+  "owned_experiment_process_groups_remaining": 0,
+  "independent_audit_sha256": "be816387d63abc029a8400856f27f7b2775b949a081de8e8ad46dd6393cf5e15",
+  "evidence_sha256": {
+    "selected-checkpoints.json": "16343754acd5d44b1bcdd5fc2e13fe796fc09b57f8a64886060d3333750c8faa",
+    "training-summary.json": "12dfc5554fbed7592e34b55dc0fd43fdf1bdb6a5a012e5613564920db4abdb31",
+    "augmented-evaluation.json": "dc665222e4d0ff580170e720b3aab9d971329a6ef85d4371d8a020bf9b1ddf3e",
+    "results/comparison.json": "f1fa67add217db13923585d6dcfdc24066b5d75b7ddd811710ed8c6e7db8ed2d",
+    "results/comparison.png": "7d2ac771baa67856975b59f5572415f8430644ac41095af44a9673bd36b1f50d",
+    "ADDENDUM.md": "f1aca03a717bdc8a0fbe82c697157f099ead926f634010f1970e4dddee71c373",
+    "Augmentation-Followup-Addendum.pdf": "881a03c87ec2a6f798ed1f1179d37ba765cf09c909bf3a65353fd197ff589d13"
+  },
+  "final_documentation_static_checks": "passed",
+  "original_artifact_files_unchanged": 125,
+  "authorized_original_file_changes": [
+    "Phase-4-Submission/README.md"
+  ]
+}

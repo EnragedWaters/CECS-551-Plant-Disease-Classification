@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-08",
+  "base_commit": "9619975a2f64954bc25d056708962eea1895d84b",
+  "followup_base_commit": "e8b2b5f3638f9ca53335b186fe73a8abbee859be",
+  "software": {
+    "python": "3.12.3",
+    "torch": "2.13.0+cu126",
+    "torchvision": "0.28.0+cu126"
+  },
+  "pillow": "12.3.0",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "original_six_checkpoint_hashes_match": true,
+  "original_split_hashes_match": true,
+  "model_code_identical": true,
+  "original_vs_current_validation_tensors": {
+    "images_checked": 50,
+    "bitwise_equal": true
+  },
+  "no_augmentation_trial_vs_original": {
+    "frozen": {
+      "initial_feature_sha256": true,
+      "initial_classifier_sha256": true,
+      "final_feature_sha256": true,
+      "best_epoch": true,
+      "best_validation_loss": true,
+      "all_epoch_metrics_match": true
+    },
+    "finetune": {
+      "initial_feature_sha256": true,
+      "initial_classifier_sha256": true,
+      "final_feature_sha256": true,
+      "best_epoch": true,
+      "best_validation_loss": true,
+      "all_epoch_metrics_match": true
+    }
+  },
+  "augmented_trial": {
+    "counts": {
+      "train": 704,
+      "validation": 176
+    },
+    "warmup_metrics_match": true,
+    "recipe": {
+      "name": "basic-v1",
+      "applies_to": "training only",
+      "order": [
+        "random_resized_crop",
+        "horizontal_flip",
+        "rotation",
+        "color_jitter"
+      ],
+      "random_resized_crop": {
+        "size": 224,
+        "scale": [
+          0.7,
+          1.0
+        ],
+        "ratio": [
+          0.75,
+          1.3333333333333333
+        ],
+        "interpolation": "bilinear",
+        "antialias": true
+      },
+      "horizontal_flip": {
+        "p": 0.5
+      },
+      "rotation": {
+        "degrees": [
+          -20,
+          20
+        ],
+        "interpolation": "nearest",
+        "expand": false,
+        "fill": [
+          124,
+          116,
+          104
+        ]
+      },
+      "color_jitter": {
+        "brightness": 0.25,
+        "contrast": 0.25,
+        "saturation": 0.25,
+        "hue": 0.05
+      }
+    },
+    "models": {
+      "frozen": {
+        "best_epoch": 2,
+        "epochs_completed": 2,
+        "batch_norm_statistics_unchanged": true
+      },
+      "finetune": {
+        "best_epoch": 2,
+        "epochs_completed": 2,
+        "batch_norm_statistics_unchanged": true
+      }
+    },
+    "peak_gpu_allocated_mib": {
+      "frozen": 148.43798828125,
+      "finetune": 578.9873046875
+    },
+    "peak_gpu_reserved_mib": {
+      "frozen": 200.0,
+      "finetune": 712.0
+    }
+  },
+  "training_transform_checks": {
+    "recipe": {
+      "name": "basic-v1",
+      "applies_to": "training only",
+      "order": [
+        "random_resized_crop",
+        "horizontal_flip",
+        "rotation",
+        "color_jitter"
+      ],
+      "random_resized_crop": {
+        "size": 224,
+        "scale": [
+          0.7,
+          1.0
+        ],
+        "ratio": [
+          0.75,
+          1.3333333333333333
+        ],
+        "interpolation": "bilinear",
+        "antialias": true
+      },
+      "horizontal_flip": {
+        "p": 0.5
+      },
+      "rotation": {
+        "degrees": [
+          -20,
+          20
+        ],
+        "interpolation": "nearest",
+        "expand": false,
+        "fill": [
+          124,
+          116,
+          104
+        ]
+      },
+      "color_jitter": {
+        "brightness": 0.25,
+        "contrast": 0.25,
+        "saturation": 0.25,
+        "hue": 0.05
+      }
+    },
+    "training_examples": [
+      {
+        "class_id": 0,
+        "image_sha256": "cc34c72a9d19c74ab2fe86204143856e370d0c981a90382535811b262bb15dda",
+        "variant_pixel_sha256": [
+          "5efe3b9b510c5f7e2841db1689dcf3deb63885446905e3e8548165c71f3679ab",
+          "3a5ff6980d1a08fcc12af02052923a7d8870f8f7f17969663d7d64f6a30b4d72",
+          "a87493dd3cea9a82894ff33c545267d27afc7ccb0b52abdd7f69ef33e0aea268"
+        ]
+      },
+      {
+        "class_id": 4,
+        "image_sha256": "22733317743ff827be0f0e66036e068e8c93cf2f9779a07696cd8cb34a19bd97",
+        "variant_pixel_sha256": [
+          "eb187ed7e29824d0b67257b08c54821774cdedf5c218546b74d79811ad123c2d",
+          "7a58663865d016fcb2674256c6bb3e6ae66a6509c8f9c3481983c32cd10bb414",
+          "98fab5d74197fb862669f57d1eff9eefc1b5842baf79514e36e1e1bb89684df0"
+        ]
+      },
+      {
+        "class_id": 9,
+        "image_sha256": "100079e00ccf046c761599235a1a73db03980fa4847b2a2fe8ea4092bca6bf5c",
+        "variant_pixel_sha256": [
+          "d716ea5078d3071ed61a92ff181c1fb62b6e203729fe69fb6aa9eaa75466609c",
+          "3bc3ceddd9fc701296d80648e5307cd3993dacd82e31e95729667ee58cbf7788",
+          "34dcc0635adf933505787c4588d5f656d7ccee8b373912b3796d647ee1a8a264"
+        ]
+      },
+      {
+        "class_id": 14,
+        "image_sha256": "127b7d76cb6fe1ecb780f1dc96fee23c7a41b0c25cb90e6f6e797b69d6937d91",
+        "variant_pixel_sha256": [
+          "c0e129de8490d080556a76b86145e46a2a3363785da0470ea0290980079b4e97",
+          "07f00eb397d8a2382fbc13b0193d76320ba834cdd6f980049d14f0aa38e092a7",
+          "1c275a915aba6833fadf16d0f3145c57912c6c2c6f8e3ee9e9f8983c0bac55eb"
+        ]
+      },
+      {
+        "class_id": 18,
+        "image_sha256": "da134693ae63c823eb13fa0c793f74e24b32439242c623f74cfd730ace00c593",
+        "variant_pixel_sha256": [
+          "65e5c1c26e08275df1a2ee1224548f647566b4a8f678423f1192e3c0b93db895",
+          "1ddd8f614ee474b3817f3e4c0c711ccc51af99e4c1501f07c90e898559637bd6",
+          "9d3d2e9e57e78aaa35e17273fb8f360425e3f34d000d1f51b4fce87c4f3d3ae2"
+        ]
+      },
+      {
+        "class_id": 21,
+        "image_sha256": "a294299b0518a50ebc275c0ec4519b022cab8b34735039f6c2a089a911f6964e",
+        "variant_pixel_sha256": [
+          "ae2b2ce73a3eff0e3a4810f67fa9e5c8723ae39cb282c8d7f54555322497a671",
+          "08b616a4836061564441bbdfc6952e2d66a75eed692f3a848920182d961ce56f",
+          "2e265fd9b96fbf87ecc2dbdb83922c00ca4686dece7a9e878ebed788ee1fa02d"
+        ]
+      }
+    ],
+    "same_seed_repeats": true,
+    "changes_actual_training_tensors": true,
+    "unaugmented_inputs_repeat": true,
+    "test_images_opened": false
+  },
+  "limits": [
+    "Original CUDA driver version was not recorded.",
+    "Short-trial equivalence does not prove all full runs will be bitwise identical.",
+    "Visual sample checks are not expert confirmation of symptom preservation.",
+    "Existing test sets have already been examined; this follow-up is exploratory."
+  ],
+  "decision": "Reuse original baseline; no full baseline retraining needed."
+}

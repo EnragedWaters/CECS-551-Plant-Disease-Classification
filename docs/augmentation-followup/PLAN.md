@@ -67,7 +67,8 @@ validation inputs. Trial scores are implementation evidence, not final results.
 Observed: RTX 4060 Laptop GPU, 8 GiB GPU memory; WSL 7.8 GiB RAM with about
 4.2 GiB available; 54 GiB free on the repository drive. Run one training or
 inference job at a time, using four PyTorch CPU threads and two loader workers.
-Supervise aggregate process RSS (3 GiB limit), host available RAM (stop below
+Supervise aggregate proportional memory (PSS, 2.5 GiB limit), summed RSS
+(6 GiB ceiling, which double-counts shared pages), host available RAM (stop below
 600 MiB), and per-command wall time (45 minutes). Keep logs and process/exit
 records outside the training child under ignored `outputs/`. Check GPU use in
 the trial before admitting full runs. Do not run parallel GPU experiments.
@@ -112,3 +113,9 @@ Use fresh destinations for a reproduction; the tools refuse overwrites. On this
 laptop commands are run under the bounded supervisor described above. Save any
 proposed paper update separately. Leave this branch for review; do not merge,
 modify the official submission package, submit to Canvas, or contact anyone.
+
+Resource-only correction before full runs: the first qualification trial was
+stopped at 3,292 MiB summed RSS while 3,087 MiB host RAM remained available.
+Summed RSS double-counts forked loader memory. The supervisor now also measures
+PSS to bound actual shared-memory usage. Retain the aborted run and retry in a
+fresh directory; no scientific settings or worker count changed.

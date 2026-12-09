@@ -25,14 +25,16 @@ four-person speaking portions.
 
 ## Read the paper and results
 
-- [IEEE paper — readable Markdown](docs/phase4-report/Phase-4-Plant-Disease-Classification.md)
-- [IEEE paper — PDF](docs/phase4-report/Phase-4-Plant-Disease-Classification.pdf)
+- [Updated IEEE paper with augmentation — PDF](docs/phase4-report/Phase-4-Plant-Disease-Classification-With-Augmentation.pdf)
+- [Updated IEEE paper with augmentation — Markdown](docs/phase4-report/Phase-4-Plant-Disease-Classification-With-Augmentation.md)
+- [Original IEEE paper — readable Markdown](docs/phase4-report/Phase-4-Plant-Disease-Classification.md)
+- [Original IEEE paper — PDF](docs/phase4-report/Phase-4-Plant-Disease-Classification.pdf)
 - [Full evaluation results](docs/evaluation/final-results.md)
-- [Separate augmentation follow-up](docs/augmentation-followup/README.md) — measured tradeoffs and an optional paper addendum.
+- [Separate augmentation follow-up](docs/augmentation-followup/README.md) — evidence for the additional experiment now included in the updated paper.
 
 The original experiment is complete. Accuracy was high on PlantVillage and much
-lower on PlantDoc. The paper describes code version `9619975`; optional later
-experiments do not replace those findings.
+lower on PlantDoc. The original paper describes code version `9619975`. The updated paper integrates
+the completed augmentation follow-up while retaining the original findings.
 
 ## Working on the project
 

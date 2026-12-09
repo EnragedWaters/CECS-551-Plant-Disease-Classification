@@ -107,6 +107,8 @@ def check_files(root=ROOT):
         require(hashlib.sha256(path.read_bytes()).hexdigest() == asset['sha256'], f'Changed presentation asset: {path.name}')
     same_copy(root, 'docs/phase4-report/Phase-4-Plant-Disease-Classification.pdf',
               'Phase-4-Submission/Phase-4-Plant-Disease-Classification.pdf')
+    same_copy(root, 'docs/phase4-report/Phase-4-Plant-Disease-Classification-With-Augmentation.pdf',
+              'Phase-4-Submission/Phase-4-Plant-Disease-Classification-With-Augmentation.pdf')
     same_copy(root, 'docs/augmentation-followup/Augmentation-Followup-Addendum.pdf',
               'Phase-4-Submission/Augmentation-Followup-Addendum.pdf')
     for name in ['Phase-4-Presentation.pptx', 'Phase-4-Presentation.pdf', 'speaker-notes.md']:

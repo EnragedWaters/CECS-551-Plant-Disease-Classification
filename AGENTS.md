@@ -2,6 +2,15 @@
 
 ## Start here: the report and findings already exist
 
+**December 9 update:** The current paper for submission is
+[the integrated IEEE paper](docs/phase4-report/Phase-4-Plant-Disease-Classification-With-Augmentation.pdf),
+with an [editable Markdown source](docs/phase4-report/Phase-4-Plant-Disease-Classification-With-Augmentation.md).
+It incorporates the completed augmentation experiment into the abstract, methods,
+results, discussion and conclusion. Use this single paper for the paper upload;
+the original paper and separate addendum remain historical evidence. Its PDF
+copy in `Phase-4-Submission/` must match the source in `docs/phase4-report/`.
+The demo and presentation still illustrate the original experiment.
+
 As of November 17, 2026, the original Phase 4 experiment is complete: data
 preparation, three training seeds, checkpoint verification, and final testing.
 **A first draft of the IEEE paper has already been submitted.** It includes the
